@@ -1,0 +1,24 @@
+main {
+    margin-top: 70px;
+}
+
+h2{
+    color: #086c6c;
+    font-weight: bolder;
+}
+
+.btn {
+    background-color: #086c6c;
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+    border: 4px solid #086c6c;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: white;
+    border: 4px #086c6c solid;
+    color: #086c6c;
+    box-sizing: border-box;
+}
